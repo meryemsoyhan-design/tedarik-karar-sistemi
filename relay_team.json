@@ -4,9 +4,21 @@
   "event": "AUTODEFENSE Hackathon · Senaryo 1 · Arka Hat",
   "team_name": "Relay",
   "members": [
-    { "name": "Ekip Üyesi 1", "role": "HSD · Karar motoru" },
-    { "name": "Ekip Üyesi 2", "role": "HSD · Arayüz" },
-    { "name": "Ekip Üyesi 3", "role": "YBS · Süreç ve yetki" },
-    { "name": "Ekip Üyesi 4", "role": "YBS · KPI ve veri" }
+    {
+      "name": "Zekiye Giritli",
+      "role": "HSD · Karar motoru"
+    },
+    {
+      "name": "Meryem Soyhan",
+      "role": "HSD · Arayüz"
+    },
+    {
+      "name": "Melis Kapucuoğlu",
+      "role": "YBS · Süreç ve yetki"
+    },
+    {
+      "name": "Fikret Kerim Gülener",
+      "role": "YBS · KPI ve veri"
+    }
   ]
 }
